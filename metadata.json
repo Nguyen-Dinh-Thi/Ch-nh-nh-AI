@@ -1,0 +1,8 @@
+{
+  "name": "Chỉnh sửa ảnh Siêu Cấp",
+  "description": "Một ứng dụng chỉnh sửa ảnh mạnh mẽ sử dụng AI để chỉnh sửa, ghép mặt, kết hợp và tạo mới hình ảnh một cách chuyên nghiệp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
